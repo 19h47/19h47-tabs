@@ -9,8 +9,10 @@
 ## Installation
 
 ```
-yarn add @19h47/tabs
+pnpm add @19h47/tabs
 ```
+
+Also works with `npm` / `yarn` / `bun`.
 
 ## Usage
 
@@ -185,13 +187,13 @@ tabs.tabs.forEach($tab => {
 ```bash
 
 # install dependencies
-$ yarn install
+$ pnpm install
 
-# serve with hot reload at localhost:3000
-$ yarn start
+# serve with hot reload
+$ pnpm dev
 
 # build for production
-$ yarn prod
+$ pnpm build
 
 ```
 

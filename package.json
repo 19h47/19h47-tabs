@@ -15,11 +15,12 @@
 	"main": "./dist/tabs.umd.cjs",
 	"module": "./dist/tabs.js",
 	"scripts": {
-		"deploy": "npm login && npm run build && npm publish",
+		"release": "pnpm build && pnpm publish",
 		"dev": "vite",
 		"build": "vite build"
 	},
 	"devDependencies": {
 		"vite": "^6.3.4"
-	}
+	},
+	"packageManager": "pnpm@12.8.1"
 }
