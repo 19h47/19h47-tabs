@@ -20,7 +20,7 @@
 		"build": "vite build"
 	},
 	"devDependencies": {
-		"vite": "^6.3.4"
+		"vite": "^8.4.4"
 	},
 	"packageManager": "pnpm@12.8.1"
 }
